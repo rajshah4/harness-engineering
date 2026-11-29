@@ -7,6 +7,14 @@ Start with **[Learn Harness Engineering](https://rajshah4.github.io/learn-openha
 
 ---
 
+## Building a Better AI Agent (Harness Engineering 2.0)
+
+A walkthrough of how the system around a model shapes what an agent can do. I cover harness choice, tool design, memory, model routing, verification, and when to use multiple agents.
+
+[Watch the talk on YouTube](https://youtu.be/R-qby2FFJ88) · [Read the full walkthrough with all 140 slides](https://rajivshah.com/blog/building-a-better-ai-agent.html)
+
+---
+
 ## Presentation Materials
 
 - **Deep Dive on Harness Engineering** (May 2026). [YouTube](https://www.youtube.com/watch?v=KijChx7q2nY) · [Blog post and slides](https://rajivshah.com/blog/harness-engineering.html) · [ODSC Podcast](https://opendatascience.com/what-is-an-agent-harness-the-architecture-behind-reliable-agentic-ai/)
